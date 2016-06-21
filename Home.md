@@ -1,4 +1,4 @@
-	public void otherInit(){
+## # 	public void otherInit(){
 		int [] lottoNumbers = {5, 12, 23, 25, 38, 41, 2};
 		System.out.println(lottoNumbers);  
 	}
