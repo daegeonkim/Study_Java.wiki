@@ -22,5 +22,6 @@ public void otherInit(){
 - 질문
    1. [[배열]]
    2. [[생성자]]
+   3. [[DTO]]
 
 
