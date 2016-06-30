@@ -1,13 +1,6 @@
 # WIKI
 
 ## 이건 이렇게 쓰는거다 !!!
-
-## Contents
-
-- 질문
-   1. [[배열]]
-   2. [[생성자]]
-
 ```java
 
 public void otherInit(){
@@ -19,4 +12,11 @@ public void otherInit(){
 ㄴ 비어있는 중괄호, 대괄호 넣는거아님 .
 */
 ```
+
+## Contents
+
+- 질문
+   1. [[배열]]
+   2. [[생성자]]
+
 
