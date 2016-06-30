@@ -24,4 +24,6 @@ public void otherInit(){
    2. [[생성자]]
    3. [[DTO]]
 
+- 정리
+   1. [[passByValue]]
 
