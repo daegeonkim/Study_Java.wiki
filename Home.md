@@ -2,6 +2,11 @@
 
 ## 이건 이렇게 쓰는거다 !!!
 
+## Contents
+
+- 질문
+   1. [[배열]]
+
 ```java
 
 public void otherInit(){
